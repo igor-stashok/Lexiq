@@ -83,8 +83,3 @@ endpoints (see `completeOllama` in `lib/llm.ts`).
 | Tailwind styling | utility classes throughout + `app/globals.css` |
 | Environment variables | `ANTHROPIC_API_KEY`, read only in Route Handlers (server-side) |
 | Metadata | `metadata` exports in `layout.tsx` and `grammar/page.tsx` |
-
-### Next step you could try (from the course)
-Refactor `apiGrammar`/`apiLookup` from `fetch` calls into **Server Actions** —
-the pattern the course teaches for mutations. The Route Handlers here are the
-simpler starting point.

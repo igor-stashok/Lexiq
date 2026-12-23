@@ -1,0 +1,18 @@
+# зависимости и сборка Next.js
+node_modules/
+.next/
+out/
+build/
+
+# служебные файлы macOS
+.DS_Store
+
+# переменные окружения и ключи API
+.env
+.env.*
+!.env.example
+
+# кэш, тесты и логи
+coverage/
+*.tsbuildinfo
+*.log

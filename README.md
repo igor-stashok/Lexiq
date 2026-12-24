@@ -65,7 +65,6 @@ app/
     breakdown/route.ts       POST /api/breakdown — sentence analysis
     chat/route.ts            POST /api/chat      — "ask about this word"
     grammar/route.ts         POST /api/grammar   — gentle correction
-    potd/route.ts            POST /api/potd      — phrase of the day
     health/ollama/route.ts   Ollama health check route handler
 components/
   SiteHeader.tsx             Nav + theme toggle (Client Component)
